@@ -324,4 +324,6 @@ public class OrderService {
     private boolean shouldFail() {
         return Math.random() < failureRate;
     }
+
+    // TODO(sentinel-ai): Add user context validation in OrderService before order creation and implement proper MDC context propagation for async processing
 }
