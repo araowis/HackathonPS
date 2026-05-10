@@ -232,4 +232,6 @@ public class PaymentService {
     private boolean shouldFail() {
         return Math.random() < failureRate;
     }
+
+    // TODO(sentinel-ai): Add idempotency key (hash of orderId) on gateway calls in PaymentService class to prevent duplicate charges on retries
 }
