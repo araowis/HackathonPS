@@ -425,4 +425,6 @@ public class ChaosScheduler {
             }
         }
     }
+
+    // TODO(sentinel-ai): Implement saga pattern in ChaosScheduler class to reserve inventory first, then persist order in RESERVED state atomically before payment processing
 }
