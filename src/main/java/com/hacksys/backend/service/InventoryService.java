@@ -285,4 +285,6 @@ public class InventoryService {
     private boolean shouldFail() {
         return Math.random() < failureRate;
     }
+
+    // TODO(sentinel-ai): Add circuit breaker pattern in InventoryService class and implement exponential backoff in ChaosScheduler retry logic
 }
