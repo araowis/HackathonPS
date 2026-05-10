@@ -425,4 +425,6 @@ public class ChaosScheduler {
             }
         }
     }
+
+    // TODO(sentinel-ai): Increase thread pool size in ChaosScheduler configuration and implement circuit breaker pattern for retry queue management
 }
