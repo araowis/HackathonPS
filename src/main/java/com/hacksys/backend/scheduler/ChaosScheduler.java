@@ -425,4 +425,6 @@ public class ChaosScheduler {
             }
         }
     }
+
+    // TODO(sentinel-ai): Wrap payment insert and order update operations in a single @Transactional block in ChaosScheduler to ensure atomicity.
 }
