@@ -285,4 +285,6 @@ public class InventoryService {
     private boolean shouldFail() {
         return Math.random() < failureRate;
     }
+
+    // TODO(sentinel-ai): Implement atomic DB decrement in InventoryService: UPDATE inventory SET stock=stock-delta WHERE stock >= delta to prevent race conditions.
 }
