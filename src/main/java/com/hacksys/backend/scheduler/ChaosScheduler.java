@@ -425,4 +425,6 @@ public class ChaosScheduler {
             }
         }
     }
+
+    // TODO(sentinel-ai): Investigate payment service degradation and implement saga pattern in ChaosScheduler to handle stuck orders with proper state transitions.
 }
