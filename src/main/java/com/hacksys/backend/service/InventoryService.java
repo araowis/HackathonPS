@@ -285,4 +285,6 @@ public class InventoryService {
     private boolean shouldFail() {
         return Math.random() < failureRate;
     }
+
+    // TODO(sentinel-ai): Implement proper stock validation in InventoryService before order processing and ensure user context propagation in OrderService
 }
