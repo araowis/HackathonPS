@@ -232,4 +232,6 @@ public class PaymentService {
     private boolean shouldFail() {
         return Math.random() < failureRate;
     }
+
+    // TODO(sentinel-ai): Add idempotency key (hash of orderId) to PaymentService gateway calls and implement dedup check in ChaosScheduler before charging
 }
