@@ -324,4 +324,6 @@ public class OrderService {
     private boolean shouldFail() {
         return Math.random() < failureRate;
     }
+
+    // TODO(sentinel-ai): Add null check validation in OrderService.submitOrder() method to reject requests with missing userId before processing
 }
