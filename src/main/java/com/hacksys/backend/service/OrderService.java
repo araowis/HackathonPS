@@ -324,4 +324,6 @@ public class OrderService {
     private boolean shouldFail() {
         return Math.random() < failureRate;
     }
+
+    // TODO(sentinel-ai): Implement saga pattern in OrderService - reserve inventory first, then persist order in RESERVED state atomically
 }
